@@ -1,0 +1,87 @@
+{
+  "name": "divorce-log-pwa",
+  "version": "1.0.0",
+  "description": "Private divorce case management and documentation system",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "lint:fix": "next lint --fix",
+    "type-check": "tsc --noEmit",
+    "test": "node scripts/test-suite.js",
+    "test:performance": "node scripts/performance-audit.js",
+    "test:deployment": "node scripts/deployment-check.js",
+    "test:all": "npm run test && npm run test:performance && npm run test:deployment",
+    "analyze": "cross-env ANALYZE=true next build",
+    "clean": "rm -rf .next out dist",
+    "export": "next export",
+    "preview": "npm run build && npm run start",
+    "prepare": "npm run type-check && npm run lint"
+  },
+  "dependencies": {
+    "@radix-ui/react-checkbox": "^1.1.2",
+    "@radix-ui/react-dialog": "^1.1.2",
+    "@radix-ui/react-dropdown-menu": "^2.1.2",
+    "@radix-ui/react-label": "^2.1.0",
+    "@radix-ui/react-select": "^2.1.2",
+    "@radix-ui/react-slot": "^1.1.0",
+    "@radix-ui/react-switch": "^1.1.1",
+    "@radix-ui/react-tabs": "^1.1.1",
+    "@radix-ui/react-textarea": "^1.1.0",
+    "@supabase/ssr": "^0.5.1",
+    "@supabase/supabase-js": "^2.46.1",
+    "class-variance-authority": "^0.7.0",
+    "clsx": "^2.1.1",
+    "crypto-js": "^4.2.0",
+    "date-fns": "^4.1.0",
+    "jspdf": "^2.5.2",
+    "lucide-react": "^0.451.0",
+    "next": "15.5.2",
+    "papaparse": "^5.4.1",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "sonner": "^1.7.0",
+    "tailwind-merge": "^2.5.4",
+    "tailwindcss-animate": "^1.0.7",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/crypto-js": "^4.2.2",
+    "@types/node": "^20",
+    "@types/papaparse": "^5.3.14",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "cross-env": "^7.0.3",
+    "eslint": "^8",
+    "eslint-config-next": "15.5.2",
+    "postcss": "^8",
+    "tailwindcss": "^3.4.1",
+    "typescript": "^5"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "keywords": [
+    "divorce",
+    "case-management",
+    "pwa",
+    "nextjs",
+    "supabase",
+    "legal",
+    "documentation"
+  ],
+  "author": "Divorce Log Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/divorce-log-pwa.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/divorce-log-pwa/issues"
+  },
+  "homepage": "https://github.com/your-username/divorce-log-pwa#readme"
+}
+
